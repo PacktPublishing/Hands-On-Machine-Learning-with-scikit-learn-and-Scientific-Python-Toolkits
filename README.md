@@ -106,7 +106,11 @@ We also provide a PDF file that has color images of the screenshots/diagrams use
 
 ## Migrating to scikit-learn 1.5.0
 
-Each chapter has a short note showing the book's code and the replacement for scikit-learn 1.5.0. Use a fresh Python 3.11 environment with `python -m pip install scikit-learn==1.5.0` and select that environment's notebook kernel. The book's `requirements.txt` pins scikit-learn 0.22. [scikit-learn 1.5.0 on PyPI](https://pypi.org/project/scikit-learn/1.5.0/)
+We wrote the book's examples for scikit-learn 0.22, the version pinned in `requirements.txt`. Since then, scikit-learn has renamed some arguments and removed some functions, so you may hit an error even when you've copied an example exactly.
+
+We recently added a short note to each chapter to help you follow along with scikit-learn 1.5.0. Open the note for the chapter you're reading to see what the book uses, what to replace it with, and where you can use the examples as written.
+
+If you'd like to try 1.5.0, use a separate Python 3.11 environment so you can switch between the two versions without reinstalling either one. In that environment, run `python -m pip install scikit-learn==1.5.0`, then select its kernel in Jupyter so the notebook uses the version you just installed. [scikit-learn 1.5.0 on PyPI](https://pypi.org/project/scikit-learn/1.5.0/)
 
 | Chapter | Migration notes |
 | --- | --- |
