@@ -104,6 +104,26 @@ jupyter notebook
 
 We also provide a PDF file that has color images of the screenshots/diagrams used in this book. [Click here to download it](https://static.packt-cdn.com/downloads/9781838826048_ColorImages.pdf).
 
+## Migrating to scikit-learn 1.5.0
+
+Each chapter has a short note showing the book's code and the replacement for scikit-learn 1.5.0. Use a fresh Python 3.11 environment with `python -m pip install scikit-learn==1.5.0` and select that environment's notebook kernel. The book's `requirements.txt` pins scikit-learn 0.22. [scikit-learn 1.5.0 on PyPI](https://pypi.org/project/scikit-learn/1.5.0/)
+
+| Chapter | Migration notes |
+| --- | --- |
+| [1 · Pandas](Chapter01/SCIKIT-LEARN-1.5.md) | No scikit-learn dependency |
+| [2 · Decision trees](Chapter02/SCIKIT-LEARN-1.5.md) | Regression criteria and tree plotting |
+| [3 · Linear models](Chapter03/SCIKIT-LEARN-1.5.md) | Boston dataset replacement, polynomial feature names, logistic regression |
+| [4 · Preprocessing](Chapter04/SCIKIT-LEARN-1.5.md) | Category encoders, imputer imports, mutual information |
+| [5 · Nearest neighbors and embeddings](Chapter05/SCIKIT-LEARN-1.5.md) | Confusion matrix plotting and distance metrics |
+| [6 · Text classification](Chapter06/SCIKIT-LEARN-1.5.md) | Vectorizer feature names, SGD loss, spaCy model |
+| [7 · Neural networks](Chapter07/SCIKIT-LEARN-1.5.md) | Fashion-MNIST arrays and supported activations |
+| [8 · Ensembles](Chapter08/SCIKIT-LEARN-1.5.md) | Partial dependence, bagging, and gradient boosting loss |
+| [9 · Multiple targets and calibration](Chapter09/SCIKIT-LEARN-1.5.md) | Chain and calibration arguments |
+| [10 · Imbalanced data](Chapter10/SCIKIT-LEARN-1.5.md) | imbalanced-learn compatibility and sampling defaults |
+| [11 · Clustering](Chapter11/SCIKIT-LEARN-1.5.md) | Agglomerative distance metric and K-means initialization |
+| [12 · Outliers](Chapter12/SCIKIT-LEARN-1.5.md) | Dataset access and novelty detection |
+| [13 · Recommender systems](Chapter13/SCIKIT-LEARN-1.5.md) | pandas pivots, Surprise, and saved models |
+
 
 ### Related products <Other books you may enjoy>
 * Python Machine Learning - Third Edition [[Packt]](https://www.packtpub.com/data/python-machine-learning-third-edition?utm_source=github&utm_medium=repository&utm_campaign=9781789955750) [[Amazon]](https://www.amazon.com/dp/1789955750)
